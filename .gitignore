@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+**/node_modules/
+frontend/dist/
+.env
+private_uploads/
+*.py[cod]
+
+preppilot.db
+*.db
